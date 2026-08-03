@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Priyanshu 👋
 
-<!--
-**letpriyanshusingh/letpriyanshusingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student
+Currently learning JavaScript & Web Development
+Currently working on a major personal project
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-HTML5
+-CSS3
+-JavaScript
+-Git
+-GitHub
+
+## Currently Learning
+
+-JavaScript
+-DOM manipulation
+-Git & GitHub
+-Web Development
+
+## Current Focus
+
+Building interactive web applications while exploring more about JavaScript and deep understanding of programming.
+
+## Current Goals
+
+-Complete my flagship personal project
+-solve LeetCode consistently
+-Build full-stack projects
+-building better profiles
+
+## Connect
+
+-LinkedIn *(https://www.linkedin.com/in/priyanshu-singh-1165a737a/)*
+-Portfolio  *(will add it after deployment)*
+-Email  *(priyanshu8432singh@gmail.com)*
