@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>- 🚀 Currently working on a long-term personal project.<br>- 🤖 Exploring programming and AI because I'm curious about how things work.<br>- 📚 Learning JavaScript in depth instead of just memorizing syntax.<br>- 🧩 Solving LeetCode regularly to become a better problem solver.<br>- 🌱 Always trying to learn something new and build cool stuff.
+<br><br>- 🚀 Currently working on a long-term personal project.<br>- 🤖 Exploring programming and AI.<br>- 📚 Learning JavaScript in depth to get better unserstanding.<br>- 🧩 Solving LeetCode regularly to get better at it.<br>- 🌱 Looking forward to become a developer.
 
 
 ## 🌐 Socials:
@@ -10,7 +10,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=letpriyanshusingh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=letpriyanshusingh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=letpriyanshusingh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 
 ---
 [![](https://komarev.com/ghpvc/?username=letpriyanshusingh&icon=0&color=0)](https://visitcount.itsvg.in)
